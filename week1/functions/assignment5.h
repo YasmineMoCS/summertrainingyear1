@@ -1,0 +1,1 @@
+int find_repeated_count( char arr[],char letter);
