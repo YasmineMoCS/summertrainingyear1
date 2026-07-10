@@ -1,0 +1,1 @@
+int find_repeated_count( int arr[],int number);
