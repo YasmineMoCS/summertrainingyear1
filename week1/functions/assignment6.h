@@ -1,0 +1,1 @@
+void find_max_without_sort(char arr[]);
