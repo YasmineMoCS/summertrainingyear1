@@ -1,0 +1,1 @@
+int* convert_into_integer_array(char arr[]);
