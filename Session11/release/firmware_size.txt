@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+    158	      0	      0	    158	     9e	C:\madinaty\college\summertrainingyear1\Session11\release\firmware.elf

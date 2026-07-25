@@ -1,0 +1,29 @@
+in lcd 
+1>> power pin
+1 go to grnd
+2 to vcc
+3 to pot
+
+2>>code pin
+control> > 
+4 to RS انا هعمل ايه instruction or dispaly data 
+5 to rw write for me
+6 to enable
+
+data> >
+7 till 14
+D0     D7
+
+3>> back light pin
+15 -> vcc anode 
+16-> gnd 
+
+its module 
+
+need power and clock and we will add E to control clock <<- processor 
+
+
+3 memorries -->>> DDRAM 
+CGROM -->> 
+CGRAM -->> special charachter  
+

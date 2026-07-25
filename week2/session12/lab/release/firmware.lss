@@ -1,0 +1,114 @@
+
+C:\madinaty\college\summertrainingyear1\session12.c\lab\release\firmware.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         000000b2  00000000  00000000  00000074  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .data         00000000  00800060  000000b2  00000126  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  2 .comment      0000002f  00000000  00000000  00000126  2**0
+                  CONTENTS, READONLY
+  3 .note.gnu.avr.deviceinfo 0000003c  00000000  00000000  00000158  2**2
+                  CONTENTS, READONLY, OCTETS
+  4 .debug_info   000004e6  00000000  00000000  00000194  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+  5 .debug_abbrev 000004a3  00000000  00000000  0000067a  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+  6 .debug_line   0000001d  00000000  00000000  00000b1d  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+  7 .debug_str    00000196  00000000  00000000  00000b3a  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	0c 94 2a 00 	jmp	0x54	; 0x54 <__ctors_end>
+   4:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+   8:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+   c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  10:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  14:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  18:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  1c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  20:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  24:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  28:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  2c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  30:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  34:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  38:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  3c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  40:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  44:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  48:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  4c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  50:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+
+00000054 <__ctors_end>:
+  54:	11 24       	eor	r1, r1
+  56:	1f be       	out	0x3f, r1	; 63
+  58:	cf e5       	ldi	r28, 0x5F	; 95
+  5a:	d8 e0       	ldi	r29, 0x08	; 8
+  5c:	de bf       	out	0x3e, r29	; 62
+  5e:	cd bf       	out	0x3d, r28	; 61
+  60:	0e 94 36 00 	call	0x6c	; 0x6c <main>
+  64:	0c 94 57 00 	jmp	0xae	; 0xae <_exit>
+
+00000068 <__bad_interrupt>:
+  68:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+
+0000006c <main>:
+  6c:	bf 9a       	sbi	0x17, 7	; 23
+
+0000006e <.L2>:
+  6e:	2f ef       	ldi	r18, 0xFF	; 255
+  70:	89 e6       	ldi	r24, 0x69	; 105
+  72:	98 e1       	ldi	r25, 0x18	; 24
+
+00000074 <.L1^B1>:
+  74:	21 50       	subi	r18, 0x01	; 1
+  76:	80 40       	sbci	r24, 0x00	; 0
+  78:	90 40       	sbci	r25, 0x00	; 0
+  7a:	e1 f7       	brne	.-8      	; 0x74 <.L1^B1>
+  7c:	00 c0       	rjmp	.+0      	; 0x7e <L0^A>
+
+0000007e <L0^A>:
+  7e:	00 00       	nop
+  80:	c7 9a       	sbi	0x18, 7	; 24
+  82:	2f ef       	ldi	r18, 0xFF	; 255
+  84:	89 e6       	ldi	r24, 0x69	; 105
+  86:	98 e1       	ldi	r25, 0x18	; 24
+
+00000088 <.L1^B2>:
+  88:	21 50       	subi	r18, 0x01	; 1
+  8a:	80 40       	sbci	r24, 0x00	; 0
+  8c:	90 40       	sbci	r25, 0x00	; 0
+  8e:	e1 f7       	brne	.-8      	; 0x88 <.L1^B2>
+  90:	00 c0       	rjmp	.+0      	; 0x92 <L0^A>
+
+00000092 <L0^A>:
+  92:	00 00       	nop
+  94:	88 b3       	in	r24, 0x18	; 24
+  96:	80 58       	subi	r24, 0x80	; 128
+  98:	88 bb       	out	0x18, r24	; 24
+  9a:	2f ef       	ldi	r18, 0xFF	; 255
+  9c:	89 e6       	ldi	r24, 0x69	; 105
+  9e:	98 e1       	ldi	r25, 0x18	; 24
+
+000000a0 <.L1^B3>:
+  a0:	21 50       	subi	r18, 0x01	; 1
+  a2:	80 40       	sbci	r24, 0x00	; 0
+  a4:	90 40       	sbci	r25, 0x00	; 0
+  a6:	e1 f7       	brne	.-8      	; 0xa0 <.L1^B3>
+  a8:	00 c0       	rjmp	.+0      	; 0xaa <L0^A>
+
+000000aa <L0^A>:
+  aa:	00 00       	nop
+  ac:	e0 cf       	rjmp	.-64     	; 0x6e <.L2>
+
+000000ae <_exit>:
+  ae:	f8 94       	cli
+
+000000b0 <__stop_program>:
+  b0:	ff cf       	rjmp	.-2      	; 0xb0 <__stop_program>

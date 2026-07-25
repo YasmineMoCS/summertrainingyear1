@@ -1,0 +1,109 @@
+fetch decode Execute
+
+PC (Program Counter)
+Job:
+Keeps track of where the next instruction is
+
+IR (Instruction Register)
+Once the PC finds the instruction...
+where does it go?
+Into the Instruction Register.
+Go to address 0002
+Memory returns
+ADD R16,R17
+Now the Instruction Register stores
+ADD R16,R17
+
+
+SP (Stack Pointer)
+This one is SUPER important.
+The Stack Pointer remembers
+"Where is the top of the stack?"
+The stack stores things like
+	function calls
+	local variables
+	return addresses
+	temporary values
+	
+	
+SREG (Status Register)
+One of the most important registers in AVR.
+It stores flags.
+Flags are tiny yes/no answers.
+
+oh well
+take a break
+read the whole pdf. i'll ask you about it and contin\
+
+m3lsh
+take 15, read, sleep
+
+
+
+
+
+System needs
+	I/O -----> Memory ----> Processor
+	formfactor? 
+	
+	
+	Processor
+	Von Nueuman 3 components
+		Processor (3 components)
+	instruction architecture
+		instruction set
+	fetch-decode-Exection
+	
+	
+	Memory
+		    Volatile vs non-Volatile --> DATA stays even if power is lost 
+				|
+				---> lose Power ---> lose DATA
+		RAM	-->>>> cuz it doesnt matter when or what order the info is read/ written 
+		ROM	- Non Volatile
+			masked 	-> by factory
+			otp		-> by dev
+			EPROM 	-> Erasable programable ROM
+			EEPROM	-> Electrical EPROM
+			flash 	-> upgraded EEPROM	-> Write Code. so that your code doesn't get removed
+		ROM layout
+			vect
+			start/ intit
+			text
+			data
+			bss
+			Read only (ro) data
+			B00t loader 
+			
+			
+			
+			
+1KB 70s 		20k USD 	500k USD
+1KB 						0.001 USD
+1KB							0.002 USD
+
+16 GB = 1024 * 1024 KB		4000 EGP
+16 GB						9000 EGP
+16GB 70s					500k * 1024 * 1024 * 50
+
+
+////////
+logic manipulate array 	->
+logic show array values	->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
