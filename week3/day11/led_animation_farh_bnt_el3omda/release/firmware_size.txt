@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+    296	      0	      0	    296	    128	C:\madinaty\college\summertrainingyear1\week3\farh_bnt_el3omda\release\firmware.elf

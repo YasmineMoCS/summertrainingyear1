@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+   1622	     34	      0	   1656	    678	C:\madinaty\college\summertrainingyear1\week3\segment with button\release\firmware.elf
